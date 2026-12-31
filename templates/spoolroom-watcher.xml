@@ -17,7 +17,7 @@
   <Overview>The Spoolroom watcher notices finished 3D prints on your network and logs them into your Spoolroom, deducting filament from the right spools. It only makes outbound connections: to your printers and to spoolroom.app. 1) In Spoolroom, open Settings, Connections, Connect a Watcher, choose Unraid and generate a setup code; paste it below. 2) Once the watcher shows Live in Spoolroom, add your printers under it there: Find printers scans your network (type your home network, such as 192.168.1.0/24, when asked), or add one by its address. Nothing is typed in the container. The watcher keeps itself up to date.</Overview>
   <Category>Tools:Utilities HomeAutomation:</Category>
   <WebUI/>
-  <TemplateURL>https://raw.githubusercontent.com/dncnwy/unraid-templates/main/templates/spoolroom-watcher.xml</TemplateURL>
+  <TemplateURL>https://raw.githubusercontent.com/Strandango/unraid-templates/main/templates/spoolroom-watcher.xml</TemplateURL>
   <Icon>https://spoolroom.app/apple-touch-icon.png</Icon>
   <ExtraParams>--restart=unless-stopped</ExtraParams>
   <PostArgs>sh -c 'wget -qO /data/.start.sh.new "$SPOOLROOM_URL/api/watcher/container-start.sh" &amp;&amp; mv /data/.start.sh.new /data/start.sh; exec sh /data/start.sh'</PostArgs>
